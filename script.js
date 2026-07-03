@@ -468,13 +468,11 @@ window.addEventListener('scroll',()=>{
     talk_human: {
       text: "Vou te encaminhar para Lopes no WhatsApp. Só um momento...",
       action: () => {
-        // Fecha o chatbot para não ficar sobreposto ao modal.
+        // Fecha o chatbot para não ficar sobreposto.
         chatbotWindow?.classList.remove('open');
 
-        // Abre o modal de cadastro para capturar os dados e enviar ao atendente selecionado.
-        const modal = document.getElementById('lead-modal');
-        modal?.classList.add('open');
-        document.body.style.overflow = 'hidden';
+        // Redireciona direto para o contato, sem formulário e sem mensagem.
+        window.open('https://wa.me/5531983484944', '_blank');
       },
       options: [{ text: "Voltar", id: "start" }]
     }
